@@ -1,4 +1,4 @@
-[![Rene Saarikko. Developer, builder, curious mind. Based in Finland.](./hero.png)](https://saarikko.dev)
+[![Rene Saarikko. Developer, builder, curious mind. Finnish Programming Champion · Under 22 · Softamestari 2026.](./hero.png)](https://saarikko.dev)
 
 I wrote my first line of code at 12 and shipped my first app at 14. These days I’m finishing school at Otaniemi in Finland, where I study physics and mathematics. One of my favourite problems came from trying to find the right classroom.
 
@@ -10,7 +10,8 @@ I wrote my first line of code at 12 and shipped my first app at 14. These days I
 
 ## Built for the real world.
 
-- **[Meren vartija ↗](https://softamestari.fi/finaali/rene-saarikko/)** · I had two hours to build a game about protecting the Baltic Sea. It won the under-22 category at Softamestari 2026, Finland’s national coding championship.
+- **[Fork My Life ↗](https://fork.saarikko.dev)** · I built a pixel art life sim in 90 minutes. You make the choices from birth to 60. It took [first place in San Francisco at Supabase Builder Day 2026](https://supabase.com/builderday/city/san-francisco/p/fork-my-life) and qualified for the global final.
+- **[Meren vartija ↗](https://softamestari.fi/finaali/rene-saarikko/)** · I had two hours to build a game about protecting the Baltic Sea. I won the [under-22 Finnish programming championship](https://softamestari.fi/#voittajat) at Softamestari 2026.
 - **[Haggle ↗](https://github.com/Zawaer/haggle)** · Our agent finds second-hand deals, checks the listings and negotiates the price. We won the condense.chat challenge at Tech: Europe in Stockholm.
 - **Protégé** · An AI tutor that learns by watching an expert work. I built the screen capture, voice interview and live coaching features. We won the ElevenLabs challenge at Hack-Nation that same weekend.
 - **Healthtech** · In two years at a startup, I built and released two apps with over 10,000 combined downloads.
